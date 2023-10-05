@@ -1,4 +1,4 @@
-# Kolekto Wiki
+# Kolekto Configs Wiki
 
 Documentação para mecher no GitHub Action:
 * [Overview](https://docs.github.com/pt/actions/using-workflows)
